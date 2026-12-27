@@ -1,0 +1,7 @@
+flowchart LR
+  A[Seeded fictional demand and candidate points] --> B[NumPy DBSCAN underserved clusters]
+  A --> C[Distance and household access-gap weights]
+  B --> D[Scenario visualization]
+  C --> E[Budget-constrained greedy maximum coverage]
+  E --> F[Selected pop-up sites and coverage metrics]
+  D --> F
