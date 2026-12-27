@@ -25,6 +25,12 @@ Python 3.11–3.13, Streamlit, pandas, NumPy, and Plotly.
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: fictional service-area planning controls, access metrics, and the synthetic branch-access map.*
+
+![Data exploration](assets/screenshots/02_analytical_workflow.png)
+
+*Data exploration: compares synthetic access distributions and branch coverage.*
+
 ## Repository structure
 
 `app.py` contains the interface; `src/model.py` holds reusable analysis; `tests/` covers reproducibility and budget constraints; `docs/` contains the data dictionary, technical documentation, model card, and user guide; `assets/` holds architecture and screenshots.
